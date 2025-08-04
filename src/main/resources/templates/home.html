@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+  <meta charset="UTF-8" />
+  <title>Home</title>
+</head>
+<body>
+<h1>Welcome, <span sec:authentication="name">Guest</span>!</h1>
+
+<!-- 또는 #authentication 객체 직접 사용 -->
+<!--
+<h1>Welcome, <span th:text="${#authentication.name}">Guest</span>!</h1>
+-->
+
+<p><a th:href="@{/logout}">Logout</a></p>
+</body>
+</html>
